@@ -57,7 +57,7 @@ I enjoy building web projects, learning how backend systems work, and solving pr
 
 <p>
   <a href="https://shubhamyadavgpu-dev.github.io/Portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=FF7139" />
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=firefox&logoColor=FF7139" />
   </a>
 </p>
 
