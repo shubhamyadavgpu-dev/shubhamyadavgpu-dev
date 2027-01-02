@@ -61,6 +61,12 @@ I enjoy building web projects, learning how backend systems work, and solving pr
   <a href="https://shubhamyadavgpu-dev.github.io/Portfolio/" target="_blank">
    <img src="https://img.shields.io/badge/Portfolio-1E3E62?style=for-the-badge&logo=firefox&logoColor=FFFFFF" />
   </a>
+</p>⚡ LeetCode Profile 
+
+<p>
+  <a href="YOUR_LEETCODE_PROFILE_URL" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=000000" />
+  </a>
 </p>
 
 ---
