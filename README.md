@@ -74,28 +74,32 @@
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=000000" />
   </a>
 </p>💻 CS Fundamentals
-   <p>
-  <a href="YOUR_DBMS_NOTES_URL" target="_blank">
+ ## 💻 CS Fundamentals
+
+<p>
+  <a href="YOUR_DBMS_NOTES_URL">
     <img src="https://img.shields.io/badge/DBMS-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   </a>
-  <a href="YOUR_OS_NOTES_URL" target="_blank">
+  <a href="YOUR_OS_NOTES_URL">
     <img src="https://img.shields.io/badge/Operating_Systems-0078D4?style=for-the-badge&logo=linux&logoColor=white" />
   </a>
-  <a href="YOUR_CN_NOTES_URL" target="_blank">
+  <a href="YOUR_CN_NOTES_URL">
     <img src="https://img.shields.io/badge/Computer_Networks-0A66C2?style=for-the-badge&logo=cisco&logoColor=white" />
   </a>
-  <a href="YOUR_OOPS_NOTES_URL" target="_blank">
+  <a href="YOUR_OOPS_NOTES_URL">
     <img src="https://img.shields.io/badge/OOPs-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
   </a>
 </p>
+
 ---
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/shubham_yadav_0331/) 
+
+## 🌐 Socials
+
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/shubham_yadav_0331/)
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@Shubhamyadavgpu-dev)
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shubhamyadavgpu@gmail.com) 
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shubhamyadavgpu@gmail.com)
 [![X](https://img.shields.io/badge/X-000000.svg?logo=X&logoColor=white)](https://x.com/byShubhambuilds)
 [![Facebook](https://img.shields.io/badge/Facebook-%230866FF.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/shubhamyadav7778/)
-
 
 ---
 # 📊 GitHub Stats:
