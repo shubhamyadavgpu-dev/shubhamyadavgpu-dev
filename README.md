@@ -74,7 +74,6 @@
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=000000" />
   </a>
 </p>💻 CS Fundamentals
- ## 💻 CS Fundamentals
 
 <p>
   <a href="YOUR_DBMS_NOTES_URL">
@@ -90,8 +89,6 @@
     <img src="https://img.shields.io/badge/OOPs-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
   </a>
 </p>
-
----
 
 ## 🌐 Socials
 
