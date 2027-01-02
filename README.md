@@ -1,8 +1,12 @@
-# Hey, I'm a B.Tech CSE Student 👋
+<h1 align="center">Hey, I'm Shubham 👋</h1>
 
-### Aspiring Full-Stack Developer | Java & DSA Learner
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=1E3E62&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student;Full-Stack+Developer;UI%2FUX+Designer;Java+%26+DSA+Learner;Building+Real-World+Projects" alt="Typing SVG" />
+</h3>
 
-I enjoy building web projects, learning how backend systems work, and solving problems one step at a time.
+<p align="center">
+  I enjoy building web projects, exploring backend technologies, designing clean interfaces, and solving problems one step at a time.
+</p>
 
 ---
 
@@ -73,8 +77,8 @@ I enjoy building web projects, learning how backend systems work, and solving pr
 
 ---
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/shubham_yadav_0331/) 
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@Shubhamyadavgpu-dev)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/shubham_yadav_0331/) 
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@Shubhamyadavgpu-dev)
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shubhamyadavgpu@gmail.com) 
 [![X](https://img.shields.io/badge/X-000000.svg?logo=X&logoColor=white)](https://x.com/byShubhambuilds)
 [![Facebook](https://img.shields.io/badge/Facebook-%230866FF.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/shubhamyadav7778/)
