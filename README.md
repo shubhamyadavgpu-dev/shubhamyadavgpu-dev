@@ -66,7 +66,7 @@ I enjoy building web projects, learning how backend systems work, and solving pr
 </p>⚡ LeetCode Profile 
 
 <p>
-  <a href="YOUR_LEETCODE_PROFILE_URL" target="_blank">
+  <a href="https://leetcode.com/u/Shubham_yadav1/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=000000" />
   </a>
 </p>
